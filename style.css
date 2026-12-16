@@ -1136,3 +1136,8 @@ details.more > summary:focus-visible {
         display: block;
     }
 }
+
+/* Foto di prodotto (16/12/2026) */
+.product-figure { margin: 14px 0 0; max-width: 420px; }
+.product-photo { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--bordo); }
+.product-figure .photo-caption { margin: 6px 0 0; }

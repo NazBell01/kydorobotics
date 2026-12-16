@@ -17,7 +17,7 @@ mostrava un rover con una scritta sbagliata e droni che irroravano: tolta dal re
 orizzontale, senza edifici, persone, targhe o macchine riconoscibili.
 
 Regole per ogni immagine nuova: niente immagini generate con l'AI che possano sembrare foto;
-niente immagini di prodotto (Core o Metal) finché Rino non lo decide; niente riquadri del
+immagini di prodotto solo se Rino le decide (16/12/2026: foto vera di Metal, `image/kydo-metal-eima.jpg`; Core ancora senza); niente riquadri del
 riconoscimento; togliere sempre i metadati EXIF prima di caricare.
 
 Se un'immagine non compare, aprila da sola nel browser
