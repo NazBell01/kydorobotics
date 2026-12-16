@@ -64,3 +64,12 @@ percentuali di accuratezza.
   sono nella sezione «Dove andiamo», prima della chiusura, in una tendina.
 - Pulsante «torna su» fisso in basso a destra.
 - Lunghezza su telefono (390 px): da circa 7,8 a circa 4,9 schermate con le tendine chiuse.
+
+## Orticole e foto di terzi (16/12/2026)
+
+Decisione di Rino: vigneto, frutteto e orticole alla pari; la funzione per le orticole resta dichiarata «in sviluppo».
+
+Registro delle foto (L-23). Licenza CC BY 2.0, https://creativecommons.org/licenses/by/2.0/, letta sulla pagina Flickr il 16/12/2026. Autore Dwight Sipler. Modifiche: ritaglio e riduzione. La didascalia con autore, titolo e licenza non va tolta.
+
+- `image/orticole-file-lattuga.jpg`: https://www.flickr.com/photos/photofarmer/8069104279
+- `image/orticole-infestanti.jpg`: https://www.flickr.com/photos/photofarmer/4858251381
