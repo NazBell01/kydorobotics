@@ -1142,3 +1142,10 @@ details.more > summary:focus-visible {
 .product-photo { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--bordo); }
 .product-figure .photo-caption { margin: 6px 0 0; }
 .photo-caption a { color: inherit; text-decoration: underline; }
+
+/* Foto dei due prodotti allineate quando le schede sono affiancate (16/12/2026) */
+@media (min-width: 720px) {
+    .products .value-item { display: flex; flex-direction: column; }
+    .products .product-figure { margin-top: auto; padding-top: 14px; }
+    .products .photo-caption { min-height: 3.2em; }
+}
