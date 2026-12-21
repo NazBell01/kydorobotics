@@ -235,6 +235,15 @@ a:focus-visible,
 }
 
 /* Pulsante di contatto, dentro il pannello di apertura. */
+.main-lead {
+    max-width: 46ch;
+    margin: 0 0 14px;
+    font-size: 1.18rem;
+    font-weight: 600;
+    line-height: 1.45;
+    color: #fff;
+}
+
 .hero-cta {
     display: flex;
     flex-wrap: wrap;
