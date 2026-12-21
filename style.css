@@ -1575,3 +1575,9 @@ footer[id] {
         scroll-margin-top: 64px;
     }
 }
+
+/* «Per chi» con due schede (pagina Prodotti, 21/12/2026) */
+.audience-card p + p { margin-top: 4px; }
+@media screen and (min-width: 720px) {
+    .audience-grid.audience-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

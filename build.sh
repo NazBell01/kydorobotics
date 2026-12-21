@@ -110,7 +110,7 @@ done
 # --- Pagine interne (21/12/2026) ---
 echo
 echo "Controllo delle pagine interne..."
-for PAGINA in costruttori/index.html metodo/index.html en/manufacturers/index.html en/method/index.html; do
+for PAGINA in prodotti/index.html metodo/index.html en/products/index.html en/method/index.html; do
     if [ ! -f "$PAGINA" ]; then
         echo "  ERRORE: $PAGINA non trovata."
         ERRORI=$((ERRORI + 1))

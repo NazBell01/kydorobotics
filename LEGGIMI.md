@@ -63,7 +63,7 @@ della costituzione in società» resta in apertura, per trasparenza.
 | Pagina IT | Pagina EN | Contenuto |
 |---|---|---|
 | `index.html` | `en/index.html` | Apertura corta, come funziona (3 passi), Core e Metal, per chi, percorso 2026-2027 e funzioni in sviluppo, contatti |
-| `costruttori/index.html` | `en/manufacturers/index.html` | Che cosa offre, Core e Metal, come si lavora insieme (4 passi), chi c'è dietro, dove incontrarci |
+| `prodotti/index.html` | `en/products/index.html` | Core e Metal, che cosa offre, per chi (costruttori e cooperative; aziende agricole invitate a provare Core nel 2027), come si lavora con costruttori e cooperative (4 passi), chi c'è dietro, dove incontrarci |
 | `metodo/index.html` | `en/method/index.html` | Le sezioni tecniche spostate dalla home senza cambiare i testi: rilievo, dal satellite alla vite, orticole, UV-C, dove andiamo |
 
 Le pagine interne richiamano stile e immagini con `../` (IT) e `../../` (EN). Ogni pagina ha
@@ -72,11 +72,16 @@ controlla anche le quattro pagine interne. Le note qui sotto sul menu del 28/11 
 per la pagina Metodo e prove.
 
 Menu comune (21/12/2026, decisione di Rino): su tutte e sei le pagine la stessa barra fissa con
-logo piccolo (porta alla home), Home, Costruttori e cooperative, Metodo e prove, Contatti, IT/EN.
+logo piccolo (porta alla home), Home, Prodotti, Metodo e prove, Contatti, IT/EN.
 La pagina corrente è evidenziata (`aria-current="page"`). Le sezioni della pagina stanno nella
 tendina «In questa pagina» (`details.nav-sections`), che un piccolo script chiude dopo la scelta.
 Su telefono le pagine vanno su una seconda riga che scorre di lato. Le pagine interne finiscono con
 «Torna alla home». Per aggiungere una pagina: copiare il blocco `<nav>` e cambiare i percorsi.
+
+Pagina Prodotti (21/12/2026, decisione di Rino): ha preso il posto di «Costruttori e cooperative».
+Gli indirizzi vecchi `costruttori/` e `en/manufacturers/` restano come piccole pagine che
+rimandano alla nuova (noindex, fuori dalla sitemap), perché i link già mandati funzionino.
+Sul sito nessun prezzo e nessuna vendita: le aziende agricole sono invitate a provare Core nel 2027.
 
 ## Navigazione (28/11/2026)
 
