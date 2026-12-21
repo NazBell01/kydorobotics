@@ -1149,3 +1149,14 @@ details.more > summary:focus-visible {
     .products .product-figure { margin-top: auto; padding-top: 14px; }
     .products .photo-caption { min-height: 3.2em; }
 }
+
+.products .value-grid + .value-grid {
+    margin-top: 36px;
+}
+
+@media screen and (min-width: 1024px) {
+    .products .value-grid + .value-grid,
+    .products-note {
+        grid-column: 2;
+    }
+}
