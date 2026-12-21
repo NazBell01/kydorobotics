@@ -107,6 +107,21 @@ for PAGINA in index.html en/index.html; do
     fi
 done
 
+# --- Pagine interne (21/12/2026) ---
+echo
+echo "Controllo delle pagine interne..."
+for PAGINA in costruttori/index.html metodo/index.html en/manufacturers/index.html en/method/index.html; do
+    if [ ! -f "$PAGINA" ]; then
+        echo "  ERRORE: $PAGINA non trovata."
+        ERRORI=$((ERRORI + 1))
+    elif grep -q '"\.\./\.\./style\.css\|"\.\./style\.css' "$PAGINA" && grep -q 'hreflang="it"' "$PAGINA" && grep -q 'hreflang="en"' "$PAGINA"; then
+        echo "  OK: $PAGINA (stile e lingue)."
+    else
+        echo "  ERRORE: in $PAGINA mancano il foglio di stile o i tag hreflang."
+        ERRORI=$((ERRORI + 1))
+    fi
+done
+
 # --- Sitemap e robots ---
 echo
 echo "Controllo di sitemap.xml e robots.txt..."

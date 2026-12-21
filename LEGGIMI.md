@@ -54,6 +54,23 @@ Le affermazioni vietate dal file `argomento-tecnico.md` non sono rientrate dalla
 in pagina non si parla di diagnosi, di guida autonoma, di precisione millimetrica né di
 percentuali di accuratezza.
 
+## Nuova struttura: home corta più due pagine (21/12/2026)
+
+Decisione di Rino del 21/12/2026: il sito non è più una pagina unica. Pubblico principale:
+costruttori e cooperative; Kydo Core è il modulo accessibile a tutti; la riga «progetto in vista
+della costituzione in società» resta in apertura, per trasparenza.
+
+| Pagina IT | Pagina EN | Contenuto |
+|---|---|---|
+| `index.html` | `en/index.html` | Apertura corta, come funziona (3 passi), Core e Metal, per chi, percorso 2026-2027 e funzioni in sviluppo, contatti |
+| `costruttori/index.html` | `en/manufacturers/index.html` | Che cosa offre, Core e Metal, come si lavora insieme (4 passi), chi c'è dietro, dove incontrarci |
+| `metodo/index.html` | `en/method/index.html` | Le sezioni tecniche spostate dalla home senza cambiare i testi: rilievo, dal satellite alla vite, orticole, UV-C, dove andiamo |
+
+Le pagine interne richiamano stile e immagini con `../` (IT) e `../../` (EN). Ogni pagina ha
+hreflang verso la sua gemella nell'altra lingua; la sitemap elenca le sei pagine. `build.sh`
+controlla anche le quattro pagine interne. Le note qui sotto sul menu del 28/11 valgono ancora
+per la pagina Metodo e prove.
+
 ## Navigazione (28/11/2026)
 
 - Menu fisso in alto con le sezioni (Prodotti, Rilievo, Metodo, UV-C, Contatti); su telefono

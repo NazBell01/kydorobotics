@@ -1181,3 +1181,261 @@ details.more > summary:focus-visible {
 /* Tendine del metodo nelle loro colonne (21/12/2026). */
 .method-inner > details.more:nth-of-type(1) { grid-area: levels; }
 .method-inner > details.more:nth-of-type(2) { grid-area: proof; }
+
+/* =========================================================
+   Nuova struttura (bozza 21/12/2026): home corta + due pagine
+   ========================================================= */
+
+/* Riga di trasparenza in apertura (decisione di Rino, 17/12 e 21/12). */
+.hero-transparency {
+    margin: 0 0 20px;
+    font-size: 0.92rem;
+    color: var(--testo-secondario);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+}
+
+.button-secondary {
+    background: transparent;
+    color: var(--testo);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    padding: 11px 24px;
+}
+
+.button-secondary:hover {
+    background: rgba(255, 255, 255, 0.10);
+}
+
+/* Come funziona: tre passi numerati */
+.steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+    counter-reset: passo;
+}
+
+.step {
+    position: relative;
+    padding: 20px 20px 20px 70px;
+    background: var(--blu-pannello);
+    border: 1px solid var(--bordo);
+    border-radius: 14px;
+    counter-increment: passo;
+}
+
+.step::before {
+    content: counter(passo);
+    position: absolute;
+    left: 18px;
+    top: 18px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #06243a;
+    background: var(--azzurro);
+}
+
+.step h3 {
+    margin: 4px 0 6px;
+    font-size: 1.1rem;
+    color: var(--testo);
+}
+
+.step p {
+    margin: 0;
+    font-size: 0.93rem;
+    color: var(--testo-secondario);
+}
+
+/* Per chi: schede con collegamento */
+.audience-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.audience-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 22px;
+    background: var(--blu-pannello);
+    border: 1px solid var(--bordo);
+    border-radius: 14px;
+}
+
+.audience-card h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--azzurro);
+}
+
+.audience-card p {
+    margin: 0;
+    font-size: 0.93rem;
+    color: var(--testo-secondario);
+}
+
+.audience-card .pillar-status {
+    margin: 0;
+}
+
+.card-link {
+    margin-top: auto;
+    padding-top: 8px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+.audience-card-main {
+    border-color: rgba(56, 189, 248, 0.55);
+}
+
+/* Percorso: linea del tempo */
+.timeline {
+    list-style: none;
+    margin: 0 0 30px;
+    padding: 0 0 0 22px;
+    border-left: 2px solid rgba(56, 189, 248, 0.45);
+}
+
+.timeline li {
+    position: relative;
+    margin: 0 0 18px;
+    font-size: 0.93rem;
+    color: var(--testo-secondario);
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: -29px;
+    top: 0.45em;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--blu-fondo);
+    border: 2px solid var(--azzurro);
+}
+
+.timeline li.done::before {
+    background: var(--azzurro);
+}
+
+.timeline .when {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ambra);
+}
+
+.dev-list {
+    list-style: none;
+    margin: 0 0 18px;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.dev-list li {
+    padding: 10px 14px;
+    border: 1px solid rgba(245, 165, 36, 0.35);
+    border-radius: 10px;
+    font-size: 0.92rem;
+    color: var(--testo-secondario);
+}
+
+.dev-list strong {
+    color: var(--testo);
+}
+
+.subsection-title {
+    margin: 0 0 12px;
+    font-size: 1.1rem;
+    color: var(--testo);
+}
+
+.closing-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.closing-about {
+    margin: 22px 0 0;
+    max-width: 60ch;
+    font-size: 0.92rem;
+    color: var(--testo-secondario);
+    text-shadow: 0 1px 10px rgba(0, 0, 0, 0.72);
+}
+
+/* Apertura ridotta delle pagine interne */
+.hero-sub {
+    padding-bottom: 26px;
+}
+
+.breadcrumb {
+    margin: 0 0 14px;
+    font-size: 0.85rem;
+    color: var(--etichetta);
+}
+
+.breadcrumb a {
+    color: var(--etichetta);
+}
+
+.site-nav-list a[aria-current="page"] {
+    color: var(--azzurro);
+}
+
+@media screen and (min-width: 720px) {
+    .steps {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .step {
+        padding: 70px 20px 22px;
+    }
+    .audience-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .hero.hero-sub {
+        min-height: 0;
+        padding-top: 60px;
+        padding-bottom: 50px;
+    }
+    .home-hero {
+        min-height: 72vh;
+    }
+    /* Le sezioni a tutta larghezza della nuova struttura non usano le due colonne. */
+    .value-inner.wide {
+        display: block;
+    }
+    .value-inner.wide .section-lead {
+        max-width: 60ch;
+    }
+    .value-inner.split .timeline {
+        margin-bottom: 0;
+    }
+}
+
+@media screen and (min-width: 720px) {
+    .steps.steps-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media screen and (min-width: 1024px) {
+    .steps.steps-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
