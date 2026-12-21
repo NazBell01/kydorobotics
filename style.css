@@ -1155,8 +1155,16 @@ details.more > summary:focus-visible {
 }
 
 @media screen and (min-width: 1024px) {
-    .products .value-grid + .value-grid,
-    .products-note {
-        grid-column: 2;
+    /* I punti comuni ai due prodotti stanno a sinistra, sotto l'introduzione. */
+    .products .value-inner { grid-template-rows: auto auto 1fr; }
+    .products .value-intro { grid-column: 1; grid-row: 1; }
+    .products .value-grid { grid-column: 2; grid-row: 1 / span 2; }
+    .products .value-grid + .value-grid {
+        grid-column: 1;
+        grid-row: 2 / span 2;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 28px;
     }
+    .products-note { grid-column: 2; grid-row: 3; align-self: start; }
 }
