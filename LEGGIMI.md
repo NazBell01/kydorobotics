@@ -71,6 +71,13 @@ hreflang verso la sua gemella nell'altra lingua; la sitemap elenca le sei pagine
 controlla anche le quattro pagine interne. Le note qui sotto sul menu del 28/11 valgono ancora
 per la pagina Metodo e prove.
 
+Menu comune (21/12/2026, decisione di Rino): su tutte e sei le pagine la stessa barra fissa con
+logo piccolo (porta alla home), Home, Costruttori e cooperative, Metodo e prove, Contatti, IT/EN.
+La pagina corrente è evidenziata (`aria-current="page"`). Le sezioni della pagina stanno nella
+tendina «In questa pagina» (`details.nav-sections`), che un piccolo script chiude dopo la scelta.
+Su telefono le pagine vanno su una seconda riga che scorre di lato. Le pagine interne finiscono con
+«Torna alla home». Per aggiungere una pagina: copiare il blocco `<nav>` e cambiare i percorsi.
+
 ## Navigazione (28/11/2026)
 
 - Menu fisso in alto con le sezioni (Prodotti, Rilievo, Metodo, UV-C, Contatti); su telefono

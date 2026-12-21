@@ -18,34 +18,40 @@
     <link rel="alternate" hreflang="x-default" href="https://kydorobotics.com/metodo/">
     <link rel="canonical" href="https://kydorobotics.com/en/method/">
     <link rel="icon" href="../../image/logo-icon.jpg">
-    <link rel="stylesheet" href="../../style.css?v=27">
+    <link rel="stylesheet" href="../../style.css?v=28">
 </head>
 <body id="top">
 
     <!-- Nuova struttura del 21/12/2026: pagina Metodo e prove (EN), sezioni spostate dalla home senza cambiare i testi. -->
-    <nav class="site-nav" aria-label="Site sections">
-        <ul class="site-nav-list">
-            <li><a href="../">Home</a></li>
-            <li><a href="#surveying">Surveying</a></li>
-            <li><a href="#method">From satellite to vine</a></li>
-            <li><a href="#vegetables">Vegetables</a></li>
-            <li><a href="#uvc">UV-C</a></li>
-            <li><a href="#directions">Where we are heading</a></li>
-        </ul>
+    <nav class="site-nav" aria-label="Site menu">
+        <div class="nav-inner">
+            <a class="nav-brand" href="../" aria-label="Kydo Robotics, home"><img src="../../image/logo-icon.jpg" alt="" width="892" height="324"></a>
+            <ul class="site-nav-list">
+                <li><a href="../">Home</a></li>
+                <li><a href="../manufacturers/">Manufacturers and cooperatives</a></li>
+                <li><a href="./" aria-current="page">Method and trials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <details class="nav-sections">
+                <summary>On this page</summary>
+                <ul>
+                    <li><a href="#surveying">Surveying</a></li>
+                    <li><a href="#method">From satellite to vine</a></li>
+                    <li><a href="#vegetables">Vegetables</a></li>
+                    <li><a href="#uvc">UV-C</a></li>
+                    <li><a href="#directions">Where we are heading</a></li>
+                </ul>
+            </details>
+            <p class="lang-switch nav-lang">
+                <a href="../../metodo/" hreflang="it" lang="it">IT</a>
+                <span aria-current="true">EN</span>
+            </p>
+        </div>
     </nav>
 
     <div class="hero hero-sub">
         <div class="hero-inner">
             <header class="hero-text">
-                <div class="header-top">
-                    <a class="logo-wrapper" href="../" aria-label="Kydo Robotics, back to home">
-                        <img src="../../image/logo-icon.jpg" alt="Kydo Robotics" class="logo-lockup" width="892" height="324">
-                    </a>
-                    <p class="lang-switch">
-                        <a href="../../metodo/" hreflang="it" lang="it">IT</a>
-                        <span aria-current="true">EN</span>
-                    </p>
-                </div>
                 <p class="breadcrumb"><a href="../">Kydo Robotics</a> › Method and trials</p>
                 <h1 class="main-title">Method and trials</h1>
                 <p class="main-lead">How close-range surveying works, what we tested in vineyards in 2026 and what we are developing.</p>
@@ -307,7 +313,8 @@
         <div class="closing-inner">
             <p class="closing-line">Complementary to aerial surveying, not an alternative to it.</p>
             <p class="closing-text">Flying solves the scale of the field. Ground surveying closes the gap that flying leaves behind.</p>
-            <p class="closing-cta"><a class="button" href="mailto:info@kydorobotics.com">Get in touch</a></p>
+            <p class="closing-cta closing-ctas"><a class="button" href="mailto:info@kydorobotics.com">Get in touch</a>
+                <a class="button button-secondary" href="../">&larr; Back to home</a></p>
         </div>
     </section>
 
@@ -326,6 +333,16 @@
         if (window.matchMedia('(min-width: 1024px)').matches) {
             document.querySelectorAll('details.more').forEach(function (d) { d.open = true; });
         }
+    </script>
+
+    <script>
+        /* Menu «In questa pagina»: si chiude dopo la scelta o con un clic fuori. */
+        (function () {
+            var d = document.querySelector('.nav-sections');
+            if (!d) { return; }
+            d.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { d.open = false; }); });
+            document.addEventListener('click', function (e) { if (!d.contains(e.target)) { d.open = false; } });
+        })();
     </script>
 
 </body>

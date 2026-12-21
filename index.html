@@ -24,20 +24,34 @@
     <link rel="canonical" href="https://kydorobotics.com/">
 
     <link rel="icon" href="image/logo-icon.jpg">
-    <link rel="stylesheet" href="style.css?v=27">
+    <link rel="stylesheet" href="style.css?v=28">
 </head>
 <body id="top">
 
     <!-- Nuova struttura del 21/12/2026: nuova struttura, home corta + due pagine. -->
-    <nav class="site-nav" aria-label="Sezioni del sito">
-        <ul class="site-nav-list">
-            <li><a href="#come-funziona">Come funziona</a></li>
-            <li><a href="#prodotti">Prodotti</a></li>
-            <li><a href="costruttori/">Costruttori e cooperative</a></li>
-            <li><a href="metodo/">Metodo e prove</a></li>
-            <li><a href="#percorso">Percorso</a></li>
-            <li><a href="#contatti">Contatti</a></li>
-        </ul>
+    <nav class="site-nav" aria-label="Menu del sito">
+        <div class="nav-inner">
+            <a class="nav-brand" href="./" aria-label="Kydo Robotics, home"><img src="image/logo-icon.jpg" alt="" width="892" height="324"></a>
+            <ul class="site-nav-list">
+                <li><a href="./" aria-current="page">Home</a></li>
+                <li><a href="costruttori/">Costruttori e cooperative</a></li>
+                <li><a href="metodo/">Metodo e prove</a></li>
+                <li><a href="#contatti">Contatti</a></li>
+            </ul>
+            <details class="nav-sections">
+                <summary>In questa pagina</summary>
+                <ul>
+                    <li><a href="#come-funziona">Come funziona</a></li>
+                    <li><a href="#prodotti">Prodotti</a></li>
+                    <li><a href="#per-chi">Per chi</a></li>
+                    <li><a href="#percorso">Percorso</a></li>
+                </ul>
+            </details>
+            <p class="lang-switch nav-lang">
+                <span aria-current="true">IT</span>
+                <a href="en/" hreflang="en" lang="en">EN</a>
+            </p>
+        </div>
     </nav>
 
     <!-- ============ Apertura corta ============ -->
@@ -51,10 +65,6 @@
                     <div class="badges">
                         <a class="news-badge" href="#percorso">2027 · Agrotech, Agriumbria, Agritechnica</a>
                     </div>
-                    <p class="lang-switch">
-                        <span aria-current="true">IT</span>
-                        <a href="en/" hreflang="en" lang="en">EN</a>
-                    </p>
                 </div>
 
                 <p class="payoff">Safe Power, Smart Farming.</p>
@@ -253,6 +263,16 @@
     </footer>
 
     <a class="to-top" href="#top" aria-label="Torna su">&uarr;</a>
+
+    <script>
+        /* Menu «In questa pagina»: si chiude dopo la scelta o con un clic fuori. */
+        (function () {
+            var d = document.querySelector('.nav-sections');
+            if (!d) { return; }
+            d.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { d.open = false; }); });
+            document.addEventListener('click', function (e) { if (!d.contains(e.target)) { d.open = false; } });
+        })();
+    </script>
 
 </body>
 </html>

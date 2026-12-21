@@ -21,20 +21,34 @@
     <link rel="canonical" href="https://kydorobotics.com/en/">
 
     <link rel="icon" href="../image/logo-icon.jpg">
-    <link rel="stylesheet" href="../style.css?v=27">
+    <link rel="stylesheet" href="../style.css?v=28">
 </head>
 <body id="top">
 
     <!-- Nuova struttura del 21/12/2026: home corta + due pagine. -->
-    <nav class="site-nav" aria-label="Site sections">
-        <ul class="site-nav-list">
-            <li><a href="#how-it-works">How it works</a></li>
-            <li><a href="#products">Products</a></li>
-            <li><a href="manufacturers/">Manufacturers and cooperatives</a></li>
-            <li><a href="method/">Method and trials</a></li>
-            <li><a href="#path">Our path</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+    <nav class="site-nav" aria-label="Site menu">
+        <div class="nav-inner">
+            <a class="nav-brand" href="./" aria-label="Kydo Robotics, home"><img src="../image/logo-icon.jpg" alt="" width="892" height="324"></a>
+            <ul class="site-nav-list">
+                <li><a href="./" aria-current="page">Home</a></li>
+                <li><a href="manufacturers/">Manufacturers and cooperatives</a></li>
+                <li><a href="method/">Method and trials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <details class="nav-sections">
+                <summary>On this page</summary>
+                <ul>
+                    <li><a href="#how-it-works">How it works</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#for-whom">Who it is for</a></li>
+                    <li><a href="#path">Our path</a></li>
+                </ul>
+            </details>
+            <p class="lang-switch nav-lang">
+                <a href="../" hreflang="it" lang="it">IT</a>
+                <span aria-current="true">EN</span>
+            </p>
+        </div>
     </nav>
 
     <!-- ============ Short hero ============ -->
@@ -48,10 +62,6 @@
                     <div class="badges">
                         <a class="news-badge" href="#path">2027 · Agrotech, Agriumbria, Agritechnica</a>
                     </div>
-                    <p class="lang-switch">
-                        <a href="../" hreflang="it" lang="it">IT</a>
-                        <span aria-current="true">EN</span>
-                    </p>
                 </div>
 
                 <p class="payoff">Safe Power, Smart Farming.</p>
@@ -250,6 +260,16 @@
     </footer>
 
     <a class="to-top" href="#top" aria-label="Back to top">&uarr;</a>
+
+    <script>
+        /* Menu «In questa pagina»: si chiude dopo la scelta o con un clic fuori. */
+        (function () {
+            var d = document.querySelector('.nav-sections');
+            if (!d) { return; }
+            d.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { d.open = false; }); });
+            document.addEventListener('click', function (e) { if (!d.contains(e.target)) { d.open = false; } });
+        })();
+    </script>
 
 </body>
 </html>

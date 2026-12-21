@@ -17,34 +17,40 @@
     <link rel="alternate" hreflang="x-default" href="https://kydorobotics.com/metodo/">
     <link rel="canonical" href="https://kydorobotics.com/metodo/">
     <link rel="icon" href="../image/logo-icon.jpg">
-    <link rel="stylesheet" href="../style.css?v=27">
+    <link rel="stylesheet" href="../style.css?v=28">
 </head>
 <body id="top">
 
     <!-- Nuova struttura del 21/12/2026: pagina Metodo e prove, con le sezioni spostate dalla home senza cambiare i testi. -->
-    <nav class="site-nav" aria-label="Sezioni del sito">
-        <ul class="site-nav-list">
-            <li><a href="../">Home</a></li>
-            <li><a href="#rilievo">Rilievo</a></li>
-            <li><a href="#metodo">Dal satellite alla vite</a></li>
-            <li><a href="#orticole">Orticole</a></li>
-            <li><a href="#uvc">UV-C</a></li>
-            <li><a href="#direzioni">Dove andiamo</a></li>
-        </ul>
+    <nav class="site-nav" aria-label="Menu del sito">
+        <div class="nav-inner">
+            <a class="nav-brand" href="../" aria-label="Kydo Robotics, home"><img src="../image/logo-icon.jpg" alt="" width="892" height="324"></a>
+            <ul class="site-nav-list">
+                <li><a href="../">Home</a></li>
+                <li><a href="../costruttori/">Costruttori e cooperative</a></li>
+                <li><a href="./" aria-current="page">Metodo e prove</a></li>
+                <li><a href="#contatti">Contatti</a></li>
+            </ul>
+            <details class="nav-sections">
+                <summary>In questa pagina</summary>
+                <ul>
+                    <li><a href="#rilievo">Rilievo</a></li>
+                    <li><a href="#metodo">Dal satellite alla vite</a></li>
+                    <li><a href="#orticole">Orticole</a></li>
+                    <li><a href="#uvc">UV-C</a></li>
+                    <li><a href="#direzioni">Dove andiamo</a></li>
+                </ul>
+            </details>
+            <p class="lang-switch nav-lang">
+                <span aria-current="true">IT</span>
+                <a href="../en/method/" hreflang="en" lang="en">EN</a>
+            </p>
+        </div>
     </nav>
 
     <div class="hero hero-sub">
         <div class="hero-inner">
             <header class="hero-text">
-                <div class="header-top">
-                    <a class="logo-wrapper" href="../" aria-label="Kydo Robotics, torna alla home">
-                        <img src="../image/logo-icon.jpg" alt="Kydo Robotics" class="logo-lockup" width="892" height="324">
-                    </a>
-                    <p class="lang-switch">
-                        <span aria-current="true">IT</span>
-                        <a href="../en/method/" hreflang="en" lang="en">EN</a>
-                    </p>
-                </div>
                 <p class="breadcrumb"><a href="../">Kydo Robotics</a> › Metodo e prove</p>
                 <h1 class="main-title">Metodo e prove</h1>
                 <p class="main-lead">Come lavora il rilievo da vicino, che cosa abbiamo provato in vigna nel 2026 e che cosa stiamo sviluppando.</p>
@@ -308,7 +314,8 @@
         <div class="closing-inner">
             <p class="closing-line">Complementare al rilievo aereo, non alternativo.</p>
             <p class="closing-text">Il volo risolve la scala dell'appezzamento. Il rilievo da terra chiude il buco che il volo lascia.</p>
-            <p class="closing-cta"><a class="button" href="mailto:info@kydorobotics.com">Scrivici</a></p>
+            <p class="closing-cta closing-ctas"><a class="button" href="mailto:info@kydorobotics.com">Scrivici</a>
+                <a class="button button-secondary" href="../">&larr; Torna alla home</a></p>
         </div>
     </section>
 
@@ -327,6 +334,16 @@
         if (window.matchMedia('(min-width: 1024px)').matches) {
             document.querySelectorAll('details.more').forEach(function (d) { d.open = true; });
         }
+    </script>
+
+    <script>
+        /* Menu «In questa pagina»: si chiude dopo la scelta o con un clic fuori. */
+        (function () {
+            var d = document.querySelector('.nav-sections');
+            if (!d) { return; }
+            d.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { d.open = false; }); });
+            document.addEventListener('click', function (e) { if (!d.contains(e.target)) { d.open = false; } });
+        })();
     </script>
 
 </body>

@@ -18,34 +18,40 @@
     <link rel="alternate" hreflang="x-default" href="https://kydorobotics.com/costruttori/">
     <link rel="canonical" href="https://kydorobotics.com/en/manufacturers/">
     <link rel="icon" href="../../image/logo-icon.jpg">
-    <link rel="stylesheet" href="../../style.css?v=27">
+    <link rel="stylesheet" href="../../style.css?v=28">
 </head>
 <body id="top">
 
     <!-- Nuova struttura del 21/12/2026: pagina per costruttori e cooperative (EN). -->
-    <nav class="site-nav" aria-label="Site sections">
-        <ul class="site-nav-list">
-            <li><a href="../">Home</a></li>
-            <li><a href="#offer">What it offers</a></li>
-            <li><a href="#products">Core and Metal</a></li>
-            <li><a href="#together">How we work</a></li>
-            <li><a href="#meet">Where to meet</a></li>
-            <li><a href="../method/">Method and trials</a></li>
-        </ul>
+    <nav class="site-nav" aria-label="Site menu">
+        <div class="nav-inner">
+            <a class="nav-brand" href="../" aria-label="Kydo Robotics, home"><img src="../../image/logo-icon.jpg" alt="" width="892" height="324"></a>
+            <ul class="site-nav-list">
+                <li><a href="../">Home</a></li>
+                <li><a href="./" aria-current="page">Manufacturers and cooperatives</a></li>
+                <li><a href="../method/">Method and trials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <details class="nav-sections">
+                <summary>On this page</summary>
+                <ul>
+                    <li><a href="#offer">What it offers</a></li>
+                    <li><a href="#products">Core and Metal</a></li>
+                    <li><a href="#together">How we work</a></li>
+                    <li><a href="#network">Who is behind it</a></li>
+                    <li><a href="#meet">Where to meet</a></li>
+                </ul>
+            </details>
+            <p class="lang-switch nav-lang">
+                <a href="../../costruttori/" hreflang="it" lang="it">IT</a>
+                <span aria-current="true">EN</span>
+            </p>
+        </div>
     </nav>
 
     <div class="hero hero-sub">
         <div class="hero-inner">
             <header class="hero-text">
-                <div class="header-top">
-                    <a class="logo-wrapper" href="../" aria-label="Kydo Robotics, back to home">
-                        <img src="../../image/logo-icon.jpg" alt="Kydo Robotics" class="logo-lockup" width="892" height="324">
-                    </a>
-                    <p class="lang-switch">
-                        <a href="../../costruttori/" hreflang="it" lang="it">IT</a>
-                        <span aria-current="true">EN</span>
-                    </p>
-                </div>
                 <p class="breadcrumb"><a href="../">Kydo Robotics</a> › Manufacturers and cooperatives</p>
                 <h1 class="main-title">For manufacturers and cooperatives</h1>
                 <p class="main-lead">A survey module to integrate in the machines that your customers and members already use. It records the plants during the passes they make anyway and shows where to look.</p>
@@ -177,13 +183,14 @@
                 <br>2–4 April · <a href="https://www.agriumbria.eu" target="_blank" rel="noopener">Agriumbria</a>, Bastia Umbra (Italy)
                 <br>14–20 November · <a href="https://www.agritechnica.com/en/" target="_blank" rel="noopener">Agritechnica</a>, Hannover (Germany)
             </p>
-            <p class="closing-cta">
+            <p class="closing-cta closing-ctas">
                 <a class="button" href="mailto:info@kydorobotics.com?subject=Manufacturers%20and%20cooperatives">Write to us to meet</a>
+                <a class="button button-secondary" href="../">&larr; Back to home</a>
             </p>
         </div>
     </section>
 
-    <footer class="main-footer">
+    <footer class="main-footer" id="contact">
         <div class="footer-inner">
             <p class="footer-brand">Kydo Robotics</p>
             <p class="footer-contact"><a href="mailto:info@kydorobotics.com">info@kydorobotics.com</a></p>
@@ -193,6 +200,16 @@
     </footer>
 
     <a class="to-top" href="#top" aria-label="Back to top">&uarr;</a>
+
+    <script>
+        /* Menu «In questa pagina»: si chiude dopo la scelta o con un clic fuori. */
+        (function () {
+            var d = document.querySelector('.nav-sections');
+            if (!d) { return; }
+            d.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { d.open = false; }); });
+            document.addEventListener('click', function (e) { if (!d.contains(e.target)) { d.open = false; } });
+        })();
+    </script>
 
 </body>
 </html>

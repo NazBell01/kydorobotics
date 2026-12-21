@@ -1439,3 +1439,139 @@ details.more > summary:focus-visible {
 @media screen and (min-width: 1024px) {
     .steps.steps-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+/* =========================================================
+   Menu comune a tutte le pagine (21/12/2026, decisione di Rino)
+   Riga 1 su telefono: logo, «In questa pagina», lingua.
+   Riga 2 su telefono: le pagine, che scorrono di lato.
+   Da 720 px in su: tutto su una riga.
+   ========================================================= */
+.nav-inner {
+    position: relative;
+    max-width: var(--larghezza);
+    margin: 0 auto;
+    padding: 6px 12px 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 10px;
+}
+
+.nav-brand {
+    display: inline-flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 6px;
+    padding: 4px 8px;
+    line-height: 0;
+}
+
+.nav-brand img {
+    width: 84px;
+    height: auto;
+}
+
+.nav-inner .site-nav-list {
+    order: 4;
+    flex: 1 0 100%;
+    max-width: none;
+    margin: 0 -12px;
+    padding: 0 6px;
+}
+
+.site-nav-list a[aria-current="page"] {
+    color: var(--azzurro);
+    box-shadow: inset 0 -2px 0 var(--azzurro);
+}
+
+.nav-sections {
+    margin-left: auto;
+}
+
+.nav-sections > summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 7px 13px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--testo);
+    white-space: nowrap;
+}
+
+.nav-sections > summary::-webkit-details-marker {
+    display: none;
+}
+
+.nav-sections > summary::after {
+    content: " ▾";
+    color: var(--etichetta);
+}
+
+.nav-sections[open] > summary {
+    border-color: var(--azzurro);
+}
+
+.nav-sections > summary:focus-visible {
+    outline: 3px solid var(--azzurro);
+    outline-offset: 2px;
+}
+
+.nav-sections ul {
+    position: absolute;
+    right: 12px;
+    top: 100%;
+    margin: 6px 0 0;
+    padding: 6px;
+    list-style: none;
+    min-width: 230px;
+    background: #0f1726;
+    border: 1px solid var(--bordo);
+    border-radius: 12px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55);
+    z-index: 60;
+}
+
+.nav-sections ul a {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    color: var(--testo-secondario);
+    text-decoration: none;
+}
+
+.nav-sections ul a:hover,
+.nav-sections ul a:focus-visible {
+    background: rgba(56, 189, 248, 0.12);
+    color: var(--azzurro);
+}
+
+.nav-lang {
+    margin: 0;
+}
+
+/* Le sezioni e i contatti non finiscono sotto il menu, che su telefono è su due righe. */
+section[id],
+footer[id] {
+    scroll-margin-top: 104px;
+}
+
+@media screen and (min-width: 720px) {
+    .nav-inner {
+        flex-wrap: nowrap;
+        padding: 4px 16px;
+    }
+    .nav-inner .site-nav-list {
+        order: 0;
+        flex: 1 1 auto;
+        margin: 0;
+        padding: 0;
+        min-width: 0;
+    }
+    section[id],
+    footer[id] {
+        scroll-margin-top: 64px;
+    }
+}
