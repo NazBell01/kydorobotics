@@ -1574,7 +1574,7 @@ footer[id] {
     .audience-grid.audience-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* Fascia con lo slogan, prima della chiusura (home) */
+/* Fascia «Figli di agricoltori», prima della chiusura (home) */
 .heritage {
     padding: 48px 18px;
     background: var(--blu-scuro);
@@ -1608,5 +1608,51 @@ footer[id] {
 
     .heritage-line {
         font-size: 2.3rem;
+    }
+}
+
+/* Slogan in apertura (home). Da 1200 px sta a destra, allineato in alto al
+   titolo: il margine superiore vale l'altezza del logo più il suo margine.
+   Sotto quella larghezza toccherebbe il titolo, quindi va sotto i pulsanti. */
+.hero-motto {
+    margin: 0;
+    padding-left: 16px;
+    border-left: 3px solid var(--verde);
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--testo);
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9);
+}
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+    .home-hero .hero-inner {
+        row-gap: 30px;
+    }
+
+    .hero-motto {
+        grid-column: 1;
+    }
+}
+
+@media (min-width: 1200px) {
+    .home-hero .hero-inner {
+        grid-template-columns: minmax(0, 780px) minmax(0, 1fr);
+        column-gap: 40px;
+        align-items: start;
+    }
+
+    .hero-motto {
+        justify-self: end;
+        margin-top: 146px;
+        padding-left: 22px;
+        font-size: 1.5rem;
+        line-height: 1.35;
+    }
+}
+
+@media (min-width: 1440px) {
+    .hero-motto {
+        font-size: 1.75rem;
     }
 }
