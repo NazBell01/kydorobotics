@@ -25,6 +25,13 @@ Se un'immagine non compare, aprila da sola nel browser
 il problema è nel file caricato: va ricaricato con «Add file → Upload files». Attenzione alle
 maiuscole nell'estensione, `.JPG` e `.jpg` sono due nomi diversi per il server.
 
+## Estratto di rapporto in home (23/12/2026)
+
+`image/esempio-foglia-tigrata.jpg`, 840 px, foto di Rino in una vigna di prova (26/08/2026),
+senza metadati. I dati della sezione «Che cosa ricevi» e dei disegni «350 metri a piedi»
+vengono da due rapporti veri: mai scrivere nomi, luoghi o regioni. Il grafico del verde è
+ridisegnato leggendo la figura del rapporto, i valori sono approssimati.
+
 ## Due prodotti (28/11/2026)
 
 Dopo l'apertura c'è la sezione «Due prodotti, una sola tecnologia» (in inglese «Two
