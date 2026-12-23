@@ -1878,17 +1878,19 @@ footer[id] {
 }
 
 @media (min-width: 1200px) {
-    #rapporto .value-inner,
-    #report .value-inner,
+    #rapporto .value-inner:not(.msg-layout),
+    #report .value-inner:not(.msg-layout),
     #da-vicino .value-inner,
     #up-close .value-inner {
         display: grid;
         grid-template-columns: minmax(0, 270px) minmax(0, 1fr);
-        column-gap: 44px;
+        gap: 0 44px;
+        align-items: start;
+        grid-template-rows: auto 1fr;
     }
 
-    #rapporto .value-intro,
-    #report .value-intro,
+    #rapporto .value-inner:not(.msg-layout) .value-intro,
+    #report .value-inner:not(.msg-layout) .value-intro,
     #da-vicino .value-intro,
     #up-close .value-intro {
         grid-row: 1 / span 2;
@@ -1908,5 +1910,109 @@ footer[id] {
 @media (min-width: 900px) {
     .key-br {
         display: none;
+    }
+}
+
+/* Il messaggio in home: foto grande e poche righe (23/12/2026) */
+.msg-card {
+    overflow: hidden;
+    background: var(--blu-pannello);
+    border: 1px solid var(--bordo);
+    border-radius: 16px;
+}
+
+.msg-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: 100% 22%;
+}
+
+.msg-body {
+    padding: 18px;
+}
+
+.msg-who {
+    margin: 0 0 10px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--verde);
+}
+
+.msg-bubble {
+    padding: 16px 18px;
+    background: #f6f8f5;
+    color: #1f2a37;
+    border-radius: 4px 16px 16px 16px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+.msg-bubble p {
+    margin: 0 0 10px;
+}
+
+.msg-bubble .msg-do {
+    padding: 10px 12px;
+    background: #dcefe2;
+    border-radius: 8px;
+}
+
+.msg-bubble .msg-link {
+    margin: 14px 0 0;
+    padding-top: 12px;
+    border-top: 1px solid #d5dcd3;
+    font-weight: 700;
+}
+
+.msg-bubble a {
+    color: #17603a;
+}
+
+#rapporto .report-sheet,
+#report .report-sheet {
+    max-width: 760px;
+}
+
+/* Da computer: titolo e messaggio a sinistra, foto a tutta altezza a destra. */
+@media (min-width: 900px) {
+    .value-inner.msg-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+        grid-template-rows: auto auto auto;
+        gap: 0 40px;
+        align-items: start;
+    }
+
+    .msg-layout .value-intro {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .msg-card {
+        display: contents;
+    }
+
+    .msg-body {
+        grid-column: 1;
+        grid-row: 2;
+        padding: 4px 0 0;
+    }
+
+    .msg-photo {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        height: 0;
+        min-height: 100%;
+        aspect-ratio: auto;
+        object-position: 100% 24%;
+        border-radius: 16px;
+    }
+
+    .msg-layout .products-note {
+        grid-column: 1 / -1;
+        max-width: none;
     }
 }
