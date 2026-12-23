@@ -201,14 +201,6 @@ a:focus-visible,
 }
 
 /* --- Testo di apertura --- */
-.payoff {
-    margin: 0 0 12px;
-    font-size: 1rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    color: var(--azzurro);
-}
-
 .main-title {
     font-size: 2rem;
     line-height: 1.15;
@@ -1580,4 +1572,41 @@ footer[id] {
 .audience-card p + p { margin-top: 4px; }
 @media screen and (min-width: 720px) {
     .audience-grid.audience-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Fascia con lo slogan, prima della chiusura (home) */
+.heritage {
+    padding: 48px 18px;
+    background: var(--blu-scuro);
+    border-top: 1px solid var(--bordo);
+}
+
+.heritage-inner {
+    max-width: var(--larghezza);
+    margin: 0 auto;
+}
+
+.heritage-line {
+    margin: 0 0 14px;
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--testo);
+    text-wrap: balance;
+}
+
+.heritage-text {
+    margin: 0;
+    max-width: 60ch;
+    color: var(--testo-secondario);
+}
+
+@media (min-width: 800px) {
+    .heritage {
+        padding: 72px 32px;
+    }
+
+    .heritage-line {
+        font-size: 2.3rem;
+    }
 }
