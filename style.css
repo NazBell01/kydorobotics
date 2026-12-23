@@ -1684,7 +1684,7 @@ footer[id] {
 }
 
 .report-rows div {
-    padding: 10px 0;
+    padding: 8px 0;
     border-top: 1px solid #d5dcd3;
 }
 
@@ -1695,6 +1695,7 @@ footer[id] {
 
 .report-rows dd {
     margin: 2px 0 0;
+    font-size: 0.95rem;
     font-weight: 600;
     line-height: 1.4;
 }
@@ -1713,8 +1714,8 @@ footer[id] {
 }
 
 .c-band { fill: #cfd8d2; }
-.c-line { fill: none; stroke: #2f7d46; stroke-width: 4; stroke-linejoin: round; }
-.c-axis text { font-size: 21px; fill: #55626f; }
+.c-line { fill: none; stroke: #2f7d46; stroke-width: 3; stroke-linejoin: round; }
+.c-axis text { font-size: 22px; fill: #55626f; }
 .story-svg .c-axis text { fill: var(--etichetta); }
 
 .report-figure figcaption,
@@ -1738,8 +1739,9 @@ footer[id] {
     display: block;
     width: 100%;
     height: auto;
-    max-height: 620px;
+    aspect-ratio: 16 / 10;
     object-fit: cover;
+    object-position: 100% 22%;
     border-radius: 14px;
 }
 
@@ -1768,7 +1770,7 @@ footer[id] {
     color: var(--testo-secondario);
 }
 
-.story-square { max-width: 250px; }
+.story-square { max-width: 150px; }
 .s-box { fill: rgba(110, 231, 165, 0.08); stroke: var(--verde); stroke-width: 2; }
 .s-row { stroke: var(--verde); stroke-width: 5; stroke-linecap: round; opacity: 0.55; }
 .s-ok { fill: var(--verde); }
@@ -1797,12 +1799,22 @@ footer[id] {
 
 @media (min-width: 900px) {
     .report-grid {
-        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+        grid-template-columns: minmax(0, 660px) 300px;
         gap: 28px;
+        align-items: start;
     }
 
     .report-sheet {
-        padding: 28px 30px;
+        padding: 22px 26px;
+    }
+
+    .report-photo img {
+        aspect-ratio: 4 / 5;
+        object-position: 100% 30%;
+    }
+
+    .c-axis text {
+        font-size: 14px;
     }
 
     .report-rows div {
@@ -1816,7 +1828,85 @@ footer[id] {
     }
 
     .story-grid {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+        grid-template-columns: 360px minmax(0, 600px);
         gap: 28px;
+    }
+}
+
+/* Le due sezioni in formato compatto (23/12/2026) */
+@media (max-width: 899px) {
+    .report-photo {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        gap: 14px;
+        align-items: center;
+    }
+
+    .report-photo img {
+        aspect-ratio: 1;
+        object-position: 100% 24%;
+        border-radius: 10px;
+    }
+
+    .report-photo figcaption {
+        margin: 0;
+    }
+
+    .story-card {
+        padding: 18px;
+    }
+
+    .story-card:first-child {
+        display: grid;
+        grid-template-columns: 108px 1fr;
+        column-gap: 16px;
+        align-items: center;
+    }
+
+    .story-card:first-child h3 {
+        grid-column: 1 / -1;
+    }
+
+    .story-card:first-child figcaption {
+        margin: 0;
+        font-size: 0.88rem;
+    }
+
+    .story-key .k-see {
+        margin-left: 0;
+    }
+}
+
+@media (min-width: 1200px) {
+    #rapporto .value-inner,
+    #report .value-inner,
+    #da-vicino .value-inner,
+    #up-close .value-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 270px) minmax(0, 1fr);
+        column-gap: 44px;
+    }
+
+    #rapporto .value-intro,
+    #report .value-intro,
+    #da-vicino .value-intro,
+    #up-close .value-intro {
+        grid-row: 1 / span 2;
+    }
+
+    #rapporto .report-grid,
+    #report .report-grid {
+        grid-template-columns: minmax(0, 1fr) 270px;
+    }
+
+    #da-vicino .story-grid,
+    #up-close .story-grid {
+        grid-template-columns: 330px minmax(0, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .key-br {
+        display: none;
     }
 }
